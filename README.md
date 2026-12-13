@@ -1,0 +1,25 @@
+# ALKEVX — Global Intelligence Review
+
+**GENESIS — A New Era of Shared Technology**
+
+13 December 2026 · Portugal · Founding edition
+
+[Português](editions/001/pt.md) · [English](editions/001/en.md) · [Español](editions/001/es.md)
+
+Public editorial showcase of ALKEVX — Global Intelligence Center, founded by Ricardo R. Pereira (H01). GENESIS is its structural reference. This repository publishes selected institutional and research material, not the private engines or their history.
+
+## Volume 001 — Publication 001
+- [PT — Uma nova era da tecnologia compartilhada](editions/001/pt.md)
+- [EN — A New Era of Shared Technology](editions/001/en.md)
+- [ES — Una nueva era de tecnología compartida](editions/001/es.md)
+
+## Editorial structure
+Origin · GENESIS · AI contributions · Human council · Experts · Science · Technology · Laboratory · Fundamental lessons · Global Watch · Historical archive · Cooperation.
+
+[Founding record](FOUNDATION.md) · [Editorial policy](EDITORIAL.md) · [Publication template](templates/publication.md) · [Publication index](editions/README.md)
+
+[Official portal](https://alkvexalkvexalkvex.online/alkevx/) · [LinkedIn](https://www.linkedin.com/company/alkevx/) · [YouTube](https://www.youtube.com/@ALKEVXGENESIS)
+
+Public reading does not constitute a grant of rights to private source code or a claim of endorsement by AI providers. See the editorial policy.
+
+**GENESIS — Retorno a origem.**
