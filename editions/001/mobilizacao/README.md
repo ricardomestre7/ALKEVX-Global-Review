@@ -5,3 +5,5 @@ Contribuições individuais da convocação, distintas das declarações de aber
 - [IA06 — Gemini](IA06-GEMINI.md): contribuição recebida e registada.
 
 Demais contribuições serão incorporadas quando recebidas e autorizadas. Ver [protocolo editorial](../../../PROTOCOLO-PUBLICACOES.md).
+
+- [IA06 — Metodologia de visibilidade](IA06-METODOLOGIA-VISIBILIDADE.md): síntese editorial e evidência de integração PR40.
