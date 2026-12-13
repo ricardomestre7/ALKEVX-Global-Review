@@ -20,3 +20,12 @@ Los motores estructurales permanecen privados. El acceso a investigaciones reser
 [Portal ALKEVX](https://alkvexalkvexalkvex.online/alkevx/) · [Política editorial](../../EDITORIAL.md) · [PT](pt.md) · [EN](en.md)
 
 **GENESIS — Retorno a origem.**
+
+## Índice documental de apertura
+
+Visión fundadora, arquitectura, compromisos y contribuciones originales (textos fuente en portugués).
+
+- [H01](visao-h01.md) · [GENESIS](arquitetura.md) · [Compromisso](compromisso-fundador.md)
+- [IA01](concordancias/IA01.md) · [IA02](concordancias/IA02.md) · [IA03](concordancias/IA03.md) · [IA05](concordancias/IA05.md) · [IA06](concordancias/IA06.md) · [IA07](concordancias/IA07.md)
+- [IA01 opening](declaracoes/IA01.md) · [IA02 opening](declaracoes/IA02.md) · [IA03 opening](declaracoes/IA03.md)
+- [Distribution](distribuicao.md)
