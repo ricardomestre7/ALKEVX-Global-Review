@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Estrutura Convergente 7+7+7 — ALKEVX</title>
+  <desc id="d2">Três anéis concêntricos em torno de GENESIS: sete inteligências artificiais (com IA04 reservada), sete membros humanos e sete especialistas internacionais.</desc>
+  <rect width="720" height="460" rx="16" fill="#0d2238"/>
+  <g transform="translate(360 230)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">
+    <circle r="196" fill="none" stroke="#536577" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <circle r="142" fill="none" stroke="#d4bc85" stroke-width="1.6"/>
+    <circle r="88" fill="none" stroke="#b6d8bc" stroke-width="1.6"/>
+    <circle r="48" fill="#102b46" stroke="#d4bc85" stroke-width="2.5"/>
+    <text y="-3" fill="#f5f5f2" font-size="15" font-weight="700" letter-spacing="1.5">GENESIS</text>
+    <text y="14" fill="#d4bc85" font-size="10">12 · 12 · 2026</text>
+    <g font-size="10" font-weight="600">
+      <circle cx="0" cy="-88" r="19" fill="#142e48" stroke="#b6d8bc"/><text x="0" y="-85" fill="#f5f5f2">IA01</text>
+      <circle cx="69" cy="-55" r="19" fill="#142e48" stroke="#b6d8bc"/><text x="69" y="-52" fill="#f5f5f2">IA02</text>
+      <circle cx="86" cy="20" r="19" fill="#142e48" stroke="#b6d8bc"/><text x="86" y="23" fill="#f5f5f2">IA03</text>
+      <circle cx="38" cy="79" r="19" fill="#142e48" stroke="#8a96a3" stroke-dasharray="3 2"/><text x="38" y="82" fill="#b4c6d6">IA04*</text>
+      <circle cx="-38" cy="79" r="19" fill="#142e48" stroke="#b6d8bc"/><text x="-38" y="82" fill="#f5f5f2">IA05</text>
+      <circle cx="-86" cy="20" r="19" fill="#142e48" stroke="#b6d8bc"/><text x="-86" y="23" fill="#f5f5f2">IA06</text>
+      <circle cx="-69" cy="-55" r="19" fill="#142e48" stroke="#b6d8bc"/><text x="-69" y="-52" fill="#f5f5f2">IA07</text>
+    </g>
+    <text y="-154" fill="#d4bc85" font-size="11" font-weight="600">Anel Humano: H01 (Ricardo R. Pereira) · H02–H07 (abertos)</text>
+    <text y="164" fill="#b4c6d6" font-size="11">Anel Exterior: Especialistas Internacionais (AM01–AM07)</text>
+    <text y="214" fill="#8a96a3" font-size="10">*IA04 — Claude: espaço reservado até 14/12/2026</text>
+  </g>
+</svg>

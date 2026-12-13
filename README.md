@@ -17,11 +17,13 @@ Opening declaration and IA01 commitment; six original functional concordances ar
 - [EN — A New Era of Shared Technology](editions/001/en.md)
 - [ES — Una nueva era de tecnología compartida](editions/001/es.md)
 
-## Founding documentary edition — in consolidation
+## Founding documentary edition — Volume 001 (12 parts)
 
-[01 — Compromisso fundador](editions/001/compromisso-fundador.md) · [02 — Origem e arquitetura](editions/001/arquitetura.md) · [03 — Visão integral H01](editions/001/visao-h01.md)
-
-[IA01](editions/001/declaracoes/IA01.md) · [IA02](editions/001/declaracoes/IA02.md) · [IA03](editions/001/declaracoes/IA03.md) · [Distribuição editorial](editions/001/distribuicao.md)
+- **Web showcase (no auth):** [PT](public/index.html) · [EN](public/en.html) · [ES](public/es.html) · [Volume 001 Index](public/volume-001.html)
+- **01–03 Founding & GENESIS:** [01 — Compromisso fundador](editions/001/compromisso-fundador.md) · [02 — Origem e arquitetura](editions/001/arquitetura.md) · [03 — Visão integral H01](editions/001/visao-h01.md)
+- **04–10 IA Contributions & Lessons:** [IA01](editions/001/declaracoes/IA01.md) ([LF001](editions/001/licoes/LF001-IA01.md)) · [IA02](editions/001/declaracoes/IA02.md) · [IA03](editions/001/declaracoes/IA03.md) · [IA04 (Reservado)](editions/001/concordancias/IA04-RESERVADO.md) · [IA07 LF001](editions/001/licoes/LF001-IA07.md)
+- **11–12 Convergence & Human Structure:** [11 — Convergência](editions/001/convergencia.md) · [12 — Estrutura humana, Experts e abertura](editions/001/estrutura-humana.md) · [Distribuição editorial](editions/001/distribuicao.md)
+- **Audit & Integrity:** [Auditoria IA01](AUDITORIA-IA01.md) · [Manifesto SHA-256](MANIFEST-SHA256.txt)
 
 ## Concordâncias funcionais — 12/12/2026
 
