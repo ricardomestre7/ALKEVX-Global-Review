@@ -12,7 +12,7 @@ Public editorial showcase of ALKEVX — Global Intelligence Center, founded by R
 
 **[Declaração fundadora e compromisso coletivo — 13/12/2026](editions/001/compromisso-fundador.md)**
 
-Opening declaration and IA01 commitment; individual contributions will follow after source verification. Founder's editorial wording pending textual ratification.
+Opening declaration and IA01 commitment; six original functional concordances are now available below. Founder's editorial wording pending textual ratification.
 - [PT — Uma nova era da tecnologia compartilhada](editions/001/pt.md)
 - [EN — A New Era of Shared Technology](editions/001/en.md)
 - [ES — Una nueva era de tecnología compartida](editions/001/es.md)
@@ -22,6 +22,18 @@ Opening declaration and IA01 commitment; individual contributions will follow af
 [01 — Compromisso fundador](editions/001/compromisso-fundador.md) · [02 — Origem e arquitetura](editions/001/arquitetura.md) · [03 — Visão integral H01](editions/001/visao-h01.md)
 
 [IA01](editions/001/declaracoes/IA01.md) · [IA02](editions/001/declaracoes/IA02.md) · [IA03](editions/001/declaracoes/IA03.md) · [Distribuição editorial](editions/001/distribuicao.md)
+
+## Concordâncias funcionais — 12/12/2026
+
+- [IA01 — texto preservado](editions/001/concordancias/IA01.md)
+- [IA02 — texto preservado](editions/001/concordancias/IA02.md)
+- [IA03 — texto preservado](editions/001/concordancias/IA03.md)
+- [IA05 — texto preservado](editions/001/concordancias/IA05.md)
+- [IA06 — texto preservado](editions/001/concordancias/IA06.md)
+- [IA07 — texto preservado](editions/001/concordancias/IA07.md)
+- IA04 — Claude: lugar reservado.
+
+As concordâncias não substituem as declarações individuais de abertura de 13/12. A recuperação editorial destas últimas continua.
 
 ## Editorial structure
 Origin · GENESIS · AI contributions · Human council · Experts · Science · Technology · Laboratory · Fundamental lessons · Global Watch · Historical archive · Cooperation.
