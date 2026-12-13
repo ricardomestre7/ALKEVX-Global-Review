@@ -9,6 +9,10 @@
 Public editorial showcase of ALKEVX — Global Intelligence Center, founded by Ricardo R. Pereira (H01). GENESIS is its structural reference. This repository publishes selected institutional and research material, not the private engines or their history.
 
 ## Volume 001 — Publication 001
+
+**[Declaração fundadora e compromisso coletivo — 13/12/2026](editions/001/compromisso-fundador.md)**
+
+Opening declaration and IA01 commitment; individual contributions will follow after source verification. Founder's editorial wording pending textual ratification.
 - [PT — Uma nova era da tecnologia compartilhada](editions/001/pt.md)
 - [EN — A New Era of Shared Technology](editions/001/en.md)
 - [ES — Una nueva era de tecnología compartida](editions/001/es.md)
