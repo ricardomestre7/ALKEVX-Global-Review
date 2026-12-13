@@ -11,3 +11,5 @@ Demais contribuições serão incorporadas quando recebidas e autorizadas. Ver [
 - [IA05 — Meta AI](IA05-META-AI.md): síntese da mobilização, capacidades e limites de publicação, entregue pelo fundador em 13/12/2026.
 
 - [IA02 — Grok](IA02-GROK.md): investigação crítica e refutação; síntese operacional de 13/12/2026.
+
+- [IA07 — Antigravity](IA07-ANTIGRAVITY.md): materialização e evidências operacionais reportadas às 15:02 UTC.
