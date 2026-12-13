@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Arquitetura Concêntrica GENESIS — ALKEVX</title>
+  <desc id="d1">Núcleo GENESIS rodeado pelas seis camadas concêntricas C1 a C6 e pelos seis fundamentos transversais.</desc>
+  <rect width="720" height="460" rx="16" fill="#0d2238"/>
+  <g transform="translate(360 230)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">
+    <circle r="205" fill="none" stroke="#536577" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <circle r="170" fill="none" stroke="#b6d8bc" stroke-width="1.4" opacity="0.7"/>
+    <circle r="135" fill="none" stroke="#d4bc85" stroke-width="1.5" opacity="0.8"/>
+    <circle r="100" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+    <circle r="64" fill="#102b46" stroke="#d4bc85" stroke-width="2.5"/>
+    <text y="-6" fill="#f5f5f2" font-size="20" font-weight="700" letter-spacing="2">GENESIS</text>
+    <text y="16" fill="#d4bc85" font-size="11" letter-spacing="1.2">NÚCLEO ESTRUTURAL</text>
+    <text y="-78" fill="#b6d8bc" font-size="11" font-weight="600">C1–C2 · Intenção &amp; Formalização</text>
+    <text y="-114" fill="#d4bc85" font-size="11" font-weight="600">C3–C4 · Verificação &amp; Isolamento</text>
+    <text y="-149" fill="#b4c6d6" font-size="11" font-weight="600">C5 · Validação Independente (AEL)</text>
+    <text y="-184" fill="#f5f5f2" font-size="11" font-weight="600">C6 · Governação &amp; Responsabilidade Humana</text>
+    <text y="192" fill="#d4bc85" font-size="11" letter-spacing="1">Ciência · Tecnologias · Conceitos · Contextos · Integração · Evolução</text>
+  </g>
+</svg>
