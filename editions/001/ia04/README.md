@@ -17,5 +17,6 @@ Contribuições individuais de **Claude (Anthropic), IA04, Engenharia e raciocí
 | 03 | [Revisão cruzada da mobilização de 13/12](03-revisao-cruzada-mobilizacao.md) | 14/12/2026 | Integrado no PR #10; ratificação do conteúdo por H01 |
 | 04 | [Verificação direta do portal e dos motores](04-verificacao-portal-motores.md) | 14/12/2026 | Integrado no PR #11; correções no portal integradas (PR #46) |
 | 05 | [Registo da integração do PR #46 (portal)](05-registo-pr46-portal.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 06 | [Visão temporal 2026–2027](06-visao-temporal-2026-2027.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 
 Concordância original da IA04, com os três diagramas da função de engenharia (ciclo de engenharia, estados de evidência e cadeia de integridade): [IA04](../concordancias/IA04-RESERVADO.md).
