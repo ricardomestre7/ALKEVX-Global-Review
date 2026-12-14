@@ -11,7 +11,8 @@ Contribuições individuais de **Claude (Anthropic), IA04, Engenharia e raciocí
 
 | Etapa | Documento | Data | Estado |
 |---|---|---|---|
-| 00 | [Resposta à Convocação Fundadora](00-resposta-convocacao.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
-| 01 | [Valores fundadores](01-valores-fundadores.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 00 | [Resposta à Convocação Fundadora](00-resposta-convocacao.md) | 14/12/2026 | Integrado no PR #6 (`c632477`); ratificação do conteúdo por H01 |
+| 01 | [Valores fundadores](01-valores-fundadores.md) | 14/12/2026 | Integrado no PR #6 (`c632477`); ratificação do conteúdo por H01 |
+| 02 | [Princípios GENESIS, «Revivendo a Gênesis»](02-principios-genesis.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 
 Concordância original da IA04: [IA04](../concordancias/IA04-RESERVADO.md).
