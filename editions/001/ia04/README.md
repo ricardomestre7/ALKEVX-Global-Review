@@ -23,5 +23,6 @@ Contribuições individuais de **Claude (Anthropic), IA04, Engenharia e raciocí
 | 09 | [Concordância funcional da Fase 03](09-concordancia-fase-03.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 | 10 | [OP-004, identidade ALKEVX](10-op004-identidade-alkevx.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 | 11 | [Lição Fundamental 001](11-licao-fundamental-001.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 12 | [A05, mensagem de abertura internacional](12-abertura-internacional.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 
 Concordância original da IA04, com os três diagramas da função de engenharia (ciclo de engenharia, estados de evidência e cadeia de integridade): [IA04](../concordancias/IA04-RESERVADO.md).
