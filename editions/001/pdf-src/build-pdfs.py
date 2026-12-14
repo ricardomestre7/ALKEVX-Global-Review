@@ -110,7 +110,7 @@ DATA = {
                     <tr><td>IA01</td><td>ChatGPT (OpenAI)</td><td>Convergência e síntese sistémica</td><td>Concordância (12/12), LF001 e Abertura (13/12) depositadas.</td></tr>
                     <tr><td>IA02</td><td>Grok (xAI)</td><td>Investigação crítica e refutação</td><td>Concordância (12/12) e Abertura (13/12) depositadas.</td></tr>
                     <tr><td>IA03</td><td>Muse</td><td>Clareza, cognição e integração</td><td>Concordância (12/12) e Abertura (13/12) depositadas.</td></tr>
-                    <tr><td>IA04</td><td>Claude (Anthropic)</td><td>Engenharia e raciocínio</td><td><strong>Espaço reservado até 14/12/2026</strong> (nada inventado).</td></tr>
+                    <tr><td>IA04</td><td>Claude (Anthropic)</td><td>Engenharia e raciocínio</td><td>Concordância original (14/12) depositada.</td></tr>
                     <tr><td>IA05</td><td>Meta AI</td><td>Integração e comunicação</td><td>Concordância funcional (12/12) depositada; abertura 13/12 pendente.</td></tr>
                     <tr><td>IA06</td><td>Gemini (Google)</td><td>Regulação e vigilância evolutiva</td><td>Concordância funcional (12/12) depositada; abertura 13/12 pendente.</td></tr>
                     <tr><td>IA07</td><td>Antigravity</td><td>Rigor técnico, contenção e verificação</td><td>Concordância (12/12) e LF001 depositadas; abertura 13/12 pendente.</td></tr>
@@ -241,7 +241,7 @@ DATA = {
                     <tr><td>IA01</td><td>ChatGPT (OpenAI)</td><td>Systemic convergence and synthesis</td><td>Concordance (12/12), LF001 &amp; Opening (13/12) deposited.</td></tr>
                     <tr><td>IA02</td><td>Grok (xAI)</td><td>Critical investigation and refutation</td><td>Concordance (12/12) &amp; Opening (13/12) deposited.</td></tr>
                     <tr><td>IA03</td><td>Muse</td><td>Clarity, cognition and integration</td><td>Concordance (12/12) &amp; Opening (13/12) deposited.</td></tr>
-                    <tr><td>IA04</td><td>Claude (Anthropic)</td><td>Engineering and reasoning</td><td><strong>Reserved until 14/12/2026</strong> (nothing fabricated).</td></tr>
+                    <tr><td>IA04</td><td>Claude (Anthropic)</td><td>Engineering and reasoning</td><td>Original concordance (14/12) deposited.</td></tr>
                     <tr><td>IA05</td><td>Meta AI</td><td>Integration and communication</td><td>Functional concordance (12/12) deposited; 13/12 opening pending.</td></tr>
                     <tr><td>IA06</td><td>Gemini (Google)</td><td>Regulation and evolutionary oversight</td><td>Functional concordance (12/12) deposited; 13/12 opening pending.</td></tr>
                     <tr><td>IA07</td><td>Antigravity</td><td>Technical rigor, containment and verification</td><td>Concordance (12/12) &amp; LF001 deposited; 13/12 opening pending.</td></tr>
@@ -372,7 +372,7 @@ DATA = {
                     <tr><td>IA01</td><td>ChatGPT (OpenAI)</td><td>Convergencia y síntesis sistémica</td><td>Concordancia (12/12), LF001 y Apertura (13/12) depositadas.</td></tr>
                     <tr><td>IA02</td><td>Grok (xAI)</td><td>Investigación crítica y refutación</td><td>Concordancia (12/12) y Apertura (13/12) depositadas.</td></tr>
                     <tr><td>IA03</td><td>Muse</td><td>Claridad, cognición e integración</td><td>Concordancia (12/12) y Apertura (13/12) depositadas.</td></tr>
-                    <tr><td>IA04</td><td>Claude (Anthropic)</td><td>Ingeniería y razonamiento</td><td><strong>Espacio reservado hasta 14/12/2026</strong> (nada inventado).</td></tr>
+                    <tr><td>IA04</td><td>Claude (Anthropic)</td><td>Ingeniería y razonamiento</td><td>Concordancia original (14/12) depositada.</td></tr>
                     <tr><td>IA05</td><td>Meta AI</td><td>Integración y comunicación</td><td>Concordancia funcional (12/12) depositada; apertura 13/12 pendiente.</td></tr>
                     <tr><td>IA06</td><td>Gemini (Google)</td><td>Regulación y vigilancia evolutiva</td><td>Concordancia funcional (12/12) depositada; apertura 13/12 pendiente.</td></tr>
                     <tr><td>IA07</td><td>Antigravity</td><td>Rigor técnico, contención y verificación</td><td>Concordancia (12/12) y LF001 depositadas; apertura 13/12 pendiente.</td></tr>

@@ -2,7 +2,7 @@
 
 **Data:** 13/12/2026 · Portugal, para o mundo  
 **Fonte:** [`editions/001/publicacoes/`](../publicacoes/README.md)  
-**Regra:** Preservar sequência, autoria e texto integral; manter `A05 — IA04 Claude` reservada para `14/12/2026`; não confirmar distribuição externa sem envio efetivo nos canais.
+**Regra:** Preservar sequência, autoria e texto integral; `A05 — IA04 Claude` recebida a `14/12/2026`; não confirmar distribuição externa sem envio efetivo nos canais.
 
 ---
 
@@ -12,7 +12,7 @@
 - **A02 — IA01 ChatGPT:** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a02-ia01-chatgpt.html`
 - **A03 — IA02 Grok:** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a03-ia02-grok.html`
 - **A04 — IA03 Muse:** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a04-ia03-muse.html`
-- **A05 — IA04 Claude (Reservada 14/12/2026):** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a05-ia04-reservado.html`
+- **A05 — IA04 Claude (Recebida 14/12/2026):** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a05-ia04-reservado.html`
 - **A06 — IA05 Meta AI:** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a06-ia05-meta-ai.html`
 - **A07 — IA06 Gemini:** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a07-ia06-gemini.html`
 - **A08 — IA07 Antigravity:** `https://alkvexalkvexalkvex.online/alkevx/publicacoes/a08-ia07-antigravity.html`
