@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="ia04i-t ia04i-d">
+  <title id="ia04i-t">IA04 — Cadeia de integridade de uma contribuição</title>
+  <desc id="ia04i-d">Uma contribuição só chega à Review por esta ordem: texto original, commit identificado, pull request com verificação, ratificação humana por H01 e publicação com hash registado no manifesto. A IA propõe e verifica; o humano autoriza e responde.</desc>
+  <defs>
+    <marker id="ia04i-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b6d8bc"/>
+    </marker>
+  </defs>
+  <rect width="720" height="360" rx="16" fill="#0d2238"/>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <text x="360" y="40" fill="#d4bc85" font-size="17" font-weight="700" letter-spacing="1">IA04 · CADEIA DE INTEGRIDADE</text>
+    <text x="360" y="62" fill="#b9cad9" font-size="12">Como uma contribuição chega à Review sem perder a prova da sua origem</text>
+
+    <!-- faixas de autoridade -->
+    <rect x="30" y="86" width="400" height="150" rx="12" fill="#10283f" stroke="#3a536b" stroke-dasharray="4 4"/>
+    <text x="230" y="106" fill="#b6d8bc" font-size="11" font-weight="600" letter-spacing="0.5">IA · PROPÕE E VERIFICA</text>
+    <rect x="450" y="86" width="240" height="150" rx="12" fill="#1a2c3b" stroke="#6b5d3a" stroke-dasharray="4 4"/>
+    <text x="570" y="106" fill="#d4bc85" font-size="11" font-weight="600" letter-spacing="0.5">HUMANO · AUTORIZA E RESPONDE</text>
+
+    <g font-size="12.5" font-weight="600">
+      <rect x="46" y="128" width="100" height="76" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="96" y="160" fill="#f5f5f2">Texto</text>
+      <text x="96" y="178" fill="#f5f5f2">original</text>
+
+      <rect x="170" y="128" width="104" height="76" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="222" y="160" fill="#f5f5f2">Commit</text>
+      <text x="222" y="178" fill="#f5f5f2">identificado</text>
+
+      <rect x="298" y="128" width="116" height="76" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="358" y="152" fill="#f5f5f2">Pull request</text>
+      <text x="358" y="170" fill="#b9cad9" font-size="11" font-weight="400">testes e build</text>
+      <text x="358" y="186" fill="#b9cad9" font-size="11" font-weight="400">verificados</text>
+
+      <rect x="466" y="128" width="208" height="76" rx="10" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+      <text x="570" y="160" fill="#f5f5f2">Ratificação por H01</text>
+      <text x="570" y="180" fill="#d4bc85" font-size="11" font-weight="400">merge · ou pedido de correção</text>
+    </g>
+    <g stroke="#b6d8bc" stroke-width="1.8" fill="none" marker-end="url(#ia04i-a)">
+      <line x1="146" y1="166" x2="166" y2="166"/>
+      <line x1="274" y1="166" x2="294" y2="166"/>
+      <line x1="414" y1="166" x2="462" y2="166"/>
+      <path d="M570 204 L570 262"/>
+    </g>
+
+    <!-- publicação e manifesto -->
+    <g font-size="12.5" font-weight="600">
+      <rect x="250" y="266" width="440" height="56" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="470" y="290" fill="#f5f5f2">Publicação na Review + hash SHA-256 no manifesto</text>
+      <text x="470" y="309" fill="#b9cad9" font-size="11" font-weight="400">qualquer pessoa pode confirmar que o texto não mudou</text>
+    </g>
+
+    <text x="40" y="290" fill="#8a96a3" font-size="11" text-anchor="start">Se uma etapa falha,</text>
+    <text x="40" y="306" fill="#8a96a3" font-size="11" text-anchor="start">nada é publicado.</text>
+    <text x="690" y="346" fill="#536577" font-size="10" text-anchor="end">Claude (Anthropic) · IA04 · 14/12/2026</text>
+  </g>
+</svg>
