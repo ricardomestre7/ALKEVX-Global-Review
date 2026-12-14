@@ -14,7 +14,7 @@ test("1. Volume 001 IA04 contains only the original, attributed Claude contribut
 });
 
 test("2. Native SVG diagrams exist and contain accessible titles", () => {
-  for (const svg of ["genesis-concentric.svg", "alkevx-7-7-7.svg", "volume-001-distribution.svg"]) {
+  for (const svg of ["genesis-concentric.svg", "alkevx-7-7-7.svg", "volume-001-distribution.svg", "ia04-ciclo-engenharia.svg", "ia04-estados-evidencia.svg", "ia04-cadeia-integridade.svg"]) {
     const content = fs.readFileSync(path.join(root, "public/assets", svg), "utf8");
     assert.match(content, /<svg[^>]*role="img"/);
     assert.match(content, /<title[^>]*>/);
