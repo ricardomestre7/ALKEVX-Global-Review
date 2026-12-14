@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="ia04c-t ia04c-d">
+  <title id="ia04c-t">IA04 — Ciclo de engenharia</title>
+  <desc id="ia04c-d">Sete etapas em ciclo: Diagnosticar, Corrigir, Testar, Revalidar, Integrar, Requalificar e Encerrar. Se um teste ou uma revalidação falhar, o trabalho volta a Diagnosticar. Integrar e Encerrar são decisões humanas.</desc>
+  <defs>
+    <marker id="ia04c-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b6d8bc"/>
+    </marker>
+    <marker id="ia04c-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e0a37a"/>
+    </marker>
+  </defs>
+  <rect width="720" height="420" rx="16" fill="#0d2238"/>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <text x="360" y="40" fill="#d4bc85" font-size="17" font-weight="700" letter-spacing="1">IA04 · CICLO DE ENGENHARIA</text>
+    <text x="360" y="62" fill="#b9cad9" font-size="12">Nenhuma etapa se salta. Uma falha volta sempre ao diagnóstico.</text>
+
+    <!-- Linha 1: Diagnosticar → Corrigir → Testar → Revalidar -->
+    <g font-size="13" font-weight="600">
+      <rect x="40" y="100" width="130" height="56" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="105" y="124" fill="#f5f5f2">1 · Diagnosticar</text>
+      <text x="105" y="143" fill="#b9cad9" font-size="11" font-weight="400">o que está errado</text>
+
+      <rect x="210" y="100" width="130" height="56" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="275" y="124" fill="#f5f5f2">2 · Corrigir</text>
+      <text x="275" y="143" fill="#b9cad9" font-size="11" font-weight="400">mudança mínima</text>
+
+      <rect x="380" y="100" width="130" height="56" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="445" y="124" fill="#f5f5f2">3 · Testar</text>
+      <text x="445" y="143" fill="#b9cad9" font-size="11" font-weight="400">reproduzível</text>
+
+      <rect x="550" y="100" width="130" height="56" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="615" y="124" fill="#f5f5f2">4 · Revalidar</text>
+      <text x="615" y="143" fill="#b9cad9" font-size="11" font-weight="400">nada se partiu</text>
+    </g>
+    <g stroke="#b6d8bc" stroke-width="1.8" fill="none" marker-end="url(#ia04c-a)">
+      <line x1="170" y1="128" x2="206" y2="128"/>
+      <line x1="340" y1="128" x2="376" y2="128"/>
+      <line x1="510" y1="128" x2="546" y2="128"/>
+      <path d="M615 156 L615 228"/>
+    </g>
+
+    <!-- Linha 2: Encerrar ← Requalificar ← Integrar -->
+    <g font-size="13" font-weight="600">
+      <rect x="550" y="232" width="130" height="56" rx="10" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+      <text x="615" y="256" fill="#f5f5f2">5 · Integrar</text>
+      <text x="615" y="275" fill="#d4bc85" font-size="11" font-weight="400">merge por H01</text>
+
+      <rect x="295" y="232" width="130" height="56" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="360" y="256" fill="#f5f5f2">6 · Requalificar</text>
+      <text x="360" y="275" fill="#b9cad9" font-size="11" font-weight="400">exame independente</text>
+
+      <rect x="40" y="232" width="130" height="56" rx="10" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+      <text x="105" y="256" fill="#f5f5f2">7 · Encerrar</text>
+      <text x="105" y="275" fill="#d4bc85" font-size="11" font-weight="400">decisão humana</text>
+    </g>
+    <g stroke="#b6d8bc" stroke-width="1.8" fill="none" marker-end="url(#ia04c-a)">
+      <line x1="550" y1="260" x2="429" y2="260"/>
+      <line x1="295" y1="260" x2="174" y2="260"/>
+    </g>
+
+    <!-- Retorno em caso de falha -->
+    <g stroke="#e0a37a" stroke-width="1.6" fill="none" stroke-dasharray="6 4" marker-end="url(#ia04c-r)">
+      <path d="M445 156 C445 196, 140 196, 112 160"/>
+    </g>
+    <text x="300" y="214" fill="#e0a37a" font-size="11.5">falhou? volta a Diagnosticar</text>
+
+    <!-- Legenda -->
+    <g font-size="11.5" text-anchor="start">
+      <rect x="40" y="326" width="14" height="14" rx="3" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <text x="62" y="338" fill="#b9cad9">Trabalho técnico: a IA propõe, executa e verifica</text>
+      <rect x="40" y="352" width="14" height="14" rx="3" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+      <text x="62" y="364" fill="#b9cad9">Decisão humana: integrar e encerrar pertencem a H01</text>
+      <line x1="40" y1="385" x2="54" y2="385" stroke="#e0a37a" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <text x="62" y="389" fill="#b9cad9">Retorno obrigatório quando a evidência falha</text>
+    </g>
+    <text x="680" y="400" fill="#536577" font-size="10" text-anchor="end">Claude (Anthropic) · IA04 · 14/12/2026</text>
+  </g>
+</svg>

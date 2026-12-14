@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="ia04e-t ia04e-d">
+  <title id="ia04e-t">IA04 — Estados de evidência</title>
+  <desc id="ia04e-d">Cinco estados por ordem: Implementado, Testado, Integrado, Homologado e Operacional. Cada estado só é declarado com a sua evidência. Implementado e Testado são verificados pela IA. Integrado, Homologado e Operacional dependem de decisão ou confirmação humana.</desc>
+  <rect width="720" height="440" rx="16" fill="#0d2238"/>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="360" y="40" fill="#d4bc85" font-size="17" font-weight="700" letter-spacing="1" text-anchor="middle">IA04 · ESTADOS DE EVIDÊNCIA</text>
+    <text x="360" y="62" fill="#b9cad9" font-size="12" text-anchor="middle">«Não declarar pronto aquilo que ainda não foi demonstrado.»</text>
+
+    <!-- cabeçalhos -->
+    <g font-size="11" fill="#8a96a3" font-weight="600" letter-spacing="0.5">
+      <text x="60" y="92">ESTADO</text>
+      <text x="250" y="92">EVIDÊNCIA EXIGIDA</text>
+      <text x="560" y="92">QUEM CONFIRMA</text>
+    </g>
+
+    <!-- degraus -->
+    <g font-size="13">
+      <rect x="40" y="102" width="640" height="52" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <circle cx="68" cy="128" r="13" fill="#0d2238" stroke="#b6d8bc"/><text x="68" y="133" fill="#b6d8bc" font-weight="700" text-anchor="middle">1</text>
+      <text x="92" y="133" fill="#f5f5f2" font-weight="600">Implementado</text>
+      <text x="250" y="133" fill="#b9cad9">código ou texto num commit identificado</text>
+      <text x="560" y="133" fill="#b6d8bc">IA</text>
+
+      <rect x="40" y="162" width="640" height="52" rx="10" fill="#142e48" stroke="#b6d8bc" stroke-width="1.5"/>
+      <circle cx="68" cy="188" r="13" fill="#0d2238" stroke="#b6d8bc"/><text x="68" y="193" fill="#b6d8bc" font-weight="700" text-anchor="middle">2</text>
+      <text x="92" y="193" fill="#f5f5f2" font-weight="600">Testado</text>
+      <text x="250" y="193" fill="#b9cad9">testes que outra pessoa consegue repetir</text>
+      <text x="560" y="193" fill="#b6d8bc">IA</text>
+
+      <rect x="40" y="222" width="640" height="52" rx="10" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+      <circle cx="68" cy="248" r="13" fill="#0d2238" stroke="#d4bc85"/><text x="68" y="253" fill="#d4bc85" font-weight="700" text-anchor="middle">3</text>
+      <text x="92" y="253" fill="#f5f5f2" font-weight="600">Integrado</text>
+      <text x="250" y="253" fill="#b9cad9">merge na main, testes verdes depois dele</text>
+      <text x="560" y="253" fill="#d4bc85">H01 (merge)</text>
+
+      <rect x="40" y="282" width="640" height="52" rx="10" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+      <circle cx="68" cy="308" r="13" fill="#0d2238" stroke="#d4bc85"/><text x="68" y="313" fill="#d4bc85" font-weight="700" text-anchor="middle">4</text>
+      <text x="92" y="313" fill="#f5f5f2" font-weight="600">Homologado</text>
+      <text x="250" y="313" fill="#b9cad9">exame independente com parecer escrito</text>
+      <text x="560" y="313" fill="#d4bc85">H01 (decisão)</text>
+
+      <rect x="40" y="342" width="640" height="52" rx="10" fill="#142e48" stroke="#d4bc85" stroke-width="2"/>
+      <circle cx="68" cy="368" r="13" fill="#0d2238" stroke="#d4bc85"/><text x="68" y="373" fill="#d4bc85" font-weight="700" text-anchor="middle">5</text>
+      <text x="92" y="373" fill="#f5f5f2" font-weight="600">Operacional</text>
+      <text x="250" y="373" fill="#b9cad9">a funcionar em produção, com registo</text>
+      <text x="560" y="373" fill="#d4bc85">H01 + uso real</text>
+    </g>
+
+    <text x="40" y="420" fill="#8a96a3" font-size="11">Cada estado exige o anterior. Sem a evidência, o estado fica por declarar.</text>
+    <text x="680" y="420" fill="#536577" font-size="10" text-anchor="end">Claude (Anthropic) · IA04 · 14/12/2026</text>
+  </g>
+</svg>
