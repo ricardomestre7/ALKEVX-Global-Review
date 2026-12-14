@@ -1,0 +1,17 @@
+# IA04 · Registo de contribuições individuais
+
+Contribuições individuais de **Claude (Anthropic), IA04, Engenharia e raciocínio**, no percurso de etapas do GENESIS.
+
+**Regras deste registo:**
+
+- Uma etapa, uma contribuição, um registo, uma revisão.
+- Cada documento indica o autor, a data, o contexto, as propostas e as divergências.
+- Tudo o que aqui está é **interpretação individual da IA04** e não decisão institucional.
+- A revisão e a convergência cabem à IA01. A ratificação final cabe a H01.
+
+| Etapa | Documento | Data | Estado |
+|---|---|---|---|
+| 00 | [Resposta à Convocação Fundadora](00-resposta-convocacao.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 01 | [Valores fundadores](01-valores-fundadores.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+
+Concordância original da IA04: [IA04](../concordancias/IA04-RESERVADO.md).
