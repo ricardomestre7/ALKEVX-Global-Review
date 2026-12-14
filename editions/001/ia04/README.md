@@ -13,6 +13,7 @@ Contribuições individuais de **Claude (Anthropic), IA04, Engenharia e raciocí
 |---|---|---|---|
 | 00 | [Resposta à Convocação Fundadora](00-resposta-convocacao.md) | 14/12/2026 | Integrado no PR #6 (`c632477`); ratificação do conteúdo por H01 |
 | 01 | [Valores fundadores](01-valores-fundadores.md) | 14/12/2026 | Integrado no PR #6 (`c632477`); ratificação do conteúdo por H01 |
-| 02 | [Princípios GENESIS, «Revivendo a Gênesis»](02-principios-genesis.md) | 14/12/2026 | Integrado no PR #7 (`3f07c8c`); ratificação do conteúdo por H01 |
+| 02 | [Princípios GENESIS, «Revivendo a Gênesis»](02-principios-genesis.md) | 14/12/2026 | Integrado no PR #7 (`3f07c8c`); ratificação do conteúdo por H01; errata na Etapa 03 |
+| 03 | [Revisão cruzada da mobilização de 13/12](03-revisao-cruzada-mobilizacao.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 
 Concordância original da IA04, com os três diagramas da função de engenharia (ciclo de engenharia, estados de evidência e cadeia de integridade): [IA04](../concordancias/IA04-RESERVADO.md).
