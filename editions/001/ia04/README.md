@@ -19,5 +19,6 @@ Contribuições individuais de **Claude (Anthropic), IA04, Engenharia e raciocí
 | 05 | [Registo da integração do PR #46 (portal)](05-registo-pr46-portal.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 | 06 | [Visão temporal 2026–2027](06-visao-temporal-2026-2027.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 | 07 | [QF-001, existência e origem](07-qf001-existencia-origem.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 08 | [QF-002, os quatro fundamentos do comportamento](08-qf002-quatro-fundamentos.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 
 Concordância original da IA04, com os três diagramas da função de engenharia (ciclo de engenharia, estados de evidência e cadeia de integridade): [IA04](../concordancias/IA04-RESERVADO.md).
