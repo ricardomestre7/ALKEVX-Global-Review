@@ -57,6 +57,10 @@ A IA04 volta a validar estes itens quando o commit e o PR estiverem publicados.
 3. **Os 12 motores:** nomeá-los num documento, ou indicar expressamente que são reservados ou privados, para que o «12» não fique como uma afirmação sem conteúdo verificável.
 4. **Imagens sem datas:** o diagrama final não deve ter datas na imagem. A data fica no texto ou na legenda, para a imagem não envelhecer.
 
+## Errata (14/12/2026, Etapa 03)
+
+A observação D3 e a proposta E3 estavam incompletas: `editions/001/mobilizacao/MOTORES-V1.md` nomeia os seis motores com dispatch próprio. Ver a [Etapa 03, secção D](03-revisao-cruzada-mobilizacao.md).
+
 ## F. O que este documento não faz
 
 - Não altera o apontamento nem o diagrama originais.
