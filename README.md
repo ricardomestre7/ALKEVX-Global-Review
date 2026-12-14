@@ -33,7 +33,7 @@ Opening declaration and IA01 commitment; six original functional concordances ar
 - [IA05 — texto preservado](editions/001/concordancias/IA05.md)
 - [IA06 — texto preservado](editions/001/concordancias/IA06.md)
 - [IA07 — texto preservado](editions/001/concordancias/IA07.md)
-- IA04 — Claude: lugar reservado.
+- [IA04 — Claude — contribuição original de 14/12/2026](editions/001/concordancias/IA04-RESERVADO.md)
 
 As concordâncias não substituem as declarações individuais de abertura de 13/12. A recuperação editorial destas últimas continua.
 

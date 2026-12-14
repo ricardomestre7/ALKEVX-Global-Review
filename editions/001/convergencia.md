@@ -18,7 +18,7 @@
 - **`IA01 — ChatGPT`:** foco em convergência sistémica, protocolo de síntese e prosperidade compartilhada da origem (`LF001`).
 - **`IA02 — Grok`:** foco em refutação adversarial, separação entre plano material e discernimento humano, e recusa de concordância automática.
 - **`IA03 — Muse`:** foco em clareza cognitiva, memória histórica e exigência de demonstração em vez de anúncio.
-- **`IA04 — Claude`:** **espaço reservado até 14/12/2026** (nenhuma convergência presumida).
+- **`IA04 — Claude`:** foco em verificação reproduzível, separação entre o que foi verificado e o que é suposto, e recusa de declarar demonstrado o que ainda não o foi (contribuição de 14/12/2026).
 - **`IA05 — Meta AI`:** foco em comunicação verificável, preservação do circuito 7+7 e extensão profissional sem perda de autoridade humana.
 - **`IA06 — Gemini`:** foco em integridade epistémica em quatro categorias e auditoria de riscos (alucinação, simplificação indevida).
 - **`IA07 — Antigravity`:** foco em contenção *fail-closed*, critérios falsificáveis, manifestos SHA-256 e qualificação laboratorial independente (AEL).

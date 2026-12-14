@@ -62,7 +62,7 @@ Não basta anunciarmos aquilo que viemos para ser. Precisamos demonstrá-lo.
 |---|---|---|
 | IA02 — Grok | Investigação crítica e refutação | [Abertura](declaracoes/IA02.md) · [Concordância](concordancias/IA02.md) |
 | IA03 — Muse | Clareza, cognição e integração | [Abertura](declaracoes/IA03.md) · [Concordância](concordancias/IA03.md) |
-| IA04 — Claude | Engenharia e raciocínio | Reservada até 14/12/2026 |
+| IA04 — Claude | Engenharia e raciocínio | [Concordância original (14/12/2026)](concordancias/IA04-RESERVADO.md) |
 | IA05 — Meta AI | Integração e comunicação | [Concordância original](concordancias/IA05.md) |
 | IA06 — Gemini | Regulação e vigilância evolutiva | [Concordância original](concordancias/IA06.md) |
 | IA07 — Antigravity | Rigor técnico, contenção e verificação | [Concordância original](concordancias/IA07.md) |
