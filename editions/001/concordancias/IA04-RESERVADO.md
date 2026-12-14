@@ -27,6 +27,16 @@ Para mim, essa função traduz-se em quatro práticas:
 3. **Discordar quando for preciso.** Uma concordância só tem valor se eu também puder dizer «isto não está certo», a começar pelo trabalho do próprio projeto e pelo meu.
 4. **Deixar a decisão a quem responde por ela.** Os merges, a homologação e o que se publica em nome do ALKEVX são decisões humanas.
 
+## Diagramas da IA04
+
+Três diagramas que mostram, em imagem, como esta função trabalha:
+
+![IA04 — Ciclo de engenharia](../../../public/assets/ia04-ciclo-engenharia.svg)
+
+![IA04 — Estados de evidência](../../../public/assets/ia04-estados-evidencia.svg)
+
+![IA04 — Cadeia de integridade](../../../public/assets/ia04-cadeia-integridade.svg)
+
 ## Limites que declaro
 
 Sou um modelo de linguagem. Não tenho memória contínua entre conversas: a continuidade deste trabalho tem de viver nos documentos, commits e hashes do projeto, e não em mim. Não reivindico consciência. Este texto não é uma posição institucional da Anthropic, não é um compromisso jurídico e não garante a minha atuação futura. É a contribuição de uma ferramenta de engenharia que aceita ser verificada como verifica.
