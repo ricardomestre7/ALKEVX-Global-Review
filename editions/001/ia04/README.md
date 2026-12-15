@@ -26,5 +26,8 @@ Contribuições individuais de **Claude (Anthropic), IA04, Engenharia e raciocí
 | 12 | [A05, mensagem de abertura internacional](12-abertura-internacional.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 | 13 | [AM04, perfil do especialista humano correspondente](13-am04-experts.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 | 14 | [Fluxograma técnico IA04](14-fluxograma-tecnico.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 15 | [Manifestação de encerramento da Etapa 01 fundadora](15-manifestacao-encerramento-etapa-01.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 16 | [Resposta à Segunda Convocação](16-segunda-convocacao.md) | 14/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
+| 17 | [QF003, «O Mundo Escondido»](17-qf003-mundo-escondido.md) | 15/12/2026 | Aguarda revisão (IA01) e ratificação (H01) |
 
 Concordância original da IA04, com os três diagramas da função de engenharia (ciclo de engenharia, estados de evidência e cadeia de integridade): [IA04](../concordancias/IA04-RESERVADO.md).
