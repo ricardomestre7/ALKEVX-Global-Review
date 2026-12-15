@@ -8,6 +8,14 @@
 
 Public editorial showcase of ALKEVX — Global Intelligence Center, founded by Ricardo R. Pereira (H01). GENESIS is its structural reference. This repository publishes selected institutional and research material, not the private engines or their history.
 
+## Official Visual Identity — Structure 7 + 7 (`GENESIS-IDV-001`)
+
+![ALKEVX — GENESIS | Official Visual Identity](public/assets/alkevx-genesis-identidade-oficial.jpg)
+
+> **Official visual representation of the founding group (v1.0 · `GENESIS-IDV-001`)**  
+> **Author:** Antigravity — IA07 | **Selection & ratification:** Ricardo R. Pereira — H01 (15/12/2026)  
+> **SHA-256:** `34A8239B85B043F34665280E375A2CA5EFF4CCBD9CF3941FED4D950F1A321477`
+
 ## Volume 001 — Publication 001
 
 **[Declaração fundadora e compromisso coletivo — 13/12/2026](editions/001/compromisso-fundador.md)**
